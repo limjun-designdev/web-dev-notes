@@ -1,0 +1,86 @@
+site_name: Web Dev Notes
+site_description: Modern CSS architecture, typography, fluid systems & award-site case studies
+site_url: https://limjun-designdev.github.io/web-dev-notes/
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: brown
+      accent: brown
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - scheme: slate
+      primary: brown
+      accent: brown
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.tracking
+    - toc.follow
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+    - content.tabs.link
+  font:
+    text: Inter
+    code: JetBrains Mono
+
+extra_css:
+  - stylesheets/extra.css
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - footnotes
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - Home: index.md
+  - CSS Architecture:
+      - css-architecture/class-naming.md
+      - css-architecture/design-tokens.md
+      - css-architecture/color-primitives.md
+  - Typography:
+      - typography/font-size.md
+      - typography/responsive-type.md
+      - typography/text-styles.md
+  - Utopia:
+      - utopia/type.md
+      - utopia/space.md
+      - utopia/grid.md
+  - Modern CSS:
+      - modern-css/container-queries.md
+      - modern-css/cascade-layers.md
+      - modern-css/oklch.md
+      - modern-css/motion-tokens.md
+      - modern-css/subgrid.md
+      - modern-css/has-selector.md
+      - modern-css/scroll-animation.md
+      - modern-css/custom-cursors.md
+  - Case Studies:
+      - case-studies/ref.md
+      - case-studies/watson.md
+      - case-studies/exoape.md
+      - case-studies/c2mtl.md
+      - case-studies/obys.md
+      - case-studies/locomotive.md
+      - case-studies/cuberto.md
+  - Reference:
+      - reference/field-notes.md
+      - reference/cheat-sheet.md

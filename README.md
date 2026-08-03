@@ -1,7 +1,9 @@
 # Web Dev Notes — docs site
 
+**Live: https://limjun-designdev.github.io/web-dev-notes/**
+
 An MkDocs + Material site. You author in **Markdown** (`docs/`); the generator builds a
-searchable, navigable website. Preview locally now; deploy free to GitHub Pages later.
+searchable, navigable website, hosted free on GitHub Pages.
 
 ## View it locally
 ```bash

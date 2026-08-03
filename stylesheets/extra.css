@@ -1,0 +1,48 @@
+/* Warm greige palette for Web Dev Notes — overrides Material's "brown" base */
+
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color:        #886147;   /* clay */
+  --md-primary-fg-color--light: #a1785d;
+  --md-primary-fg-color--dark:  #6b4c39;
+  --md-accent-fg-color:         #6b4c39;
+  --md-default-bg-color:        #faf8f4;   /* warm off-white */
+  --md-typeset-a-color:         #886147;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color:        #c9ac96;   /* warm tan on dark */
+  --md-accent-fg-color:         #dccabd;
+  --md-default-bg-color:        #1a1613;   /* warm near-black */
+  --md-typeset-a-color:         #c9ac96;
+}
+
+/* keep the top bar a calm warm tone rather than a saturated slab */
+.md-header,
+.md-tabs {
+  background-color: var(--md-primary-fg-color--dark);
+}
+[data-md-color-scheme="slate"] .md-header,
+[data-md-color-scheme="slate"] .md-tabs {
+  background-color: #2a2620;
+}
+
+/* ---- tonal swatch bar (Color primitives page) ---- */
+.swatch-scale {
+  display: flex;
+  margin: 1.2rem 0;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+.swatch-scale span {
+  flex: 1;
+  min-height: 3.4rem;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 0.35rem;
+  font-family: var(--md-code-font-family, monospace);
+  font-size: 0.62rem;
+}
+.swatch-scale .dark-txt  { color: #2e1f18; }
+.swatch-scale .light-txt { color: #f4f2ee; }

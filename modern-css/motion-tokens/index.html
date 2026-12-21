@@ -338,6 +338,26 @@
     
     
       <li class="md-tabs__item">
+        <a href="../../ecom-case-studies/on/" class="md-tabs__link">
+          
+  
+  
+  E-com Case Studies
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
         <a href="../../reference/field-notes/" class="md-tabs__link">
           
   
@@ -1223,6 +1243,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../clip-and-translate-parallax/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clip-and-translate parallax
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../custom-cursors/" class="md-nav__link">
         
   
@@ -1536,7 +1584,7 @@
   <span class="md-ellipsis">
     
   
-    Reference
+    E-com Case Studies
   
 
     
@@ -1549,6 +1597,149 @@
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    E-com Case Studies
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/on/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    on.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/lululemon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lululemon.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/zara/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    zara.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1844,7 +2035,7 @@
 </div>
 <div class="admonition warning">
 <p class="admonition-title">Rule of thumb</p>
-<p>Compositor properties + simple-to-moderate choreography → <strong>CSS / WAAPI</strong>. Runtime-computed values, complex timelines, or non-DOM targets → <strong>GSAP</strong>. You write the trigger/condition JS either way — so if the tween is <code>transform</code>/<code>opacity</code>, a class-toggle or <code>el.animate()</code> usually removes the library entirely. (GSAP is free since 2025, but bundle weight still counts.) It's exactly the boundary your <a href="../../reference/field-notes/">case studies</a> sit on — they use GSAP only because they cross into WebGL + orchestration.</p>
+<p>Compositor properties + simple-to-moderate choreography → <strong>CSS / WAAPI</strong>. Runtime-computed values, complex timelines, or non-DOM targets → <strong>GSAP</strong>. You write the trigger/condition JS either way — so if the tween is <code>transform</code>/<code>opacity</code>, a class-toggle or <code>el.animate()</code> usually removes the library entirely. (GSAP is free since 2025, but bundle weight still counts.) It's exactly the boundary your <a href="../../reference/field-notes/">case studies</a> sit on — they use GSAP only because they cross into WebGL + orchestration. Though not always: Cuberto's <a href="../clip-and-translate-parallax/">image parallax</a> is pure <code>transform</code> on a plain DOM node, which by this rule should never have needed the library at all.</p>
 </div>
 <h2 id="native-vs-library">Native vs library<a class="headerlink" href="#native-vs-library" title="Permanent link">&para;</a></h2>
 <p><strong>"Native" = built into the browser.</strong> WAAPI (<code>element.animate()</code>) is already part of vanilla JS — like <code>querySelector</code> or <code>fetch</code>. Nothing to install, <strong>0 KB</strong>, can't be abandoned. A <em>library</em> (Motion, GSAP) is extra code you download and bundle. Same language; one ships inside the browser, the other you add.</p>

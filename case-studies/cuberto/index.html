@@ -16,7 +16,7 @@
         <link rel="prev" href="../locomotive/">
       
       
-        <link rel="next" href="../../reference/field-notes/">
+        <link rel="next" href="../../ecom-case-studies/on/">
       
       
         
@@ -323,6 +323,26 @@
   
   
   Case Studies
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../ecom-case-studies/on/" class="md-tabs__link">
+          
+  
+  
+  E-com Case Studies
 
         </a>
       </li>
@@ -1094,6 +1114,34 @@
   
   
     <li class="md-nav__item">
+      <a href="../../modern-css/clip-and-translate-parallax/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Clip-and-translate parallax
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
       <a href="../../modern-css/custom-cursors/" class="md-nav__link">
         
   
@@ -1435,6 +1483,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#the-interaction-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The interaction layer
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1481,7 +1540,7 @@
   <span class="md-ellipsis">
     
   
-    Reference
+    E-com Case Studies
   
 
     
@@ -1494,6 +1553,149 @@
         
         <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
           <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    E-com Case Studies
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/on/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    on.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/lululemon/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    lululemon.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../ecom-case-studies/zara/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    zara.com
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" >
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Reference
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_8">
             <span class="md-nav__icon md-icon"></span>
             
   
@@ -1614,6 +1816,17 @@
   
 </li>
       
+        <li class="md-nav__item">
+  <a href="#the-interaction-layer" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        The interaction layer
+      
+    </span>
+  </a>
+  
+</li>
+      
     </ul>
   
 </nav>
@@ -1702,6 +1915,9 @@
 </div>
 <h2 id="the-custom-cursor-tell">The custom-cursor tell<a class="headerlink" href="#the-custom-cursor-tell" title="Permanent link">&para;</a></h2>
 <p>Heavy <code>(pointer: fine)</code> vs <code>(pointer: coarse)</code> queries (25+ rules) — they adapt hover and cursor behaviour to input type, the signature of Cuberto's famous custom-cursor interactions. Responsiveness here isn't just width; it's <em>input modality</em>.</p>
+<h2 id="the-interaction-layer">The interaction layer<a class="headerlink" href="#the-interaction-layer" title="Permanent link">&para;</a></h2>
+<p>Off the responsiveness axis, but worth recording: motion is <strong>GSAP + ScrollTrigger over Lenis</strong> smooth-scroll, wired into a Barba-style namespaced component registry (<code>.cb-preview</code>, <code>.cb-splitshow</code>, …) inside the single <code>bundle.js</code>. Every image parallax on the site is one shared recipe — <code>scale: 1.05</code> on the inner media, <code>y: −10% → +10%</code> scrubbed across the full viewport crossing — with a <code>-static</code> class to opt out.</p>
+<p>That recipe, its geometry trap, and the CSS-native rebuild are pulled apart in <a href="../../modern-css/clip-and-translate-parallax/">clip-and-translate parallax</a>.</p>
 <div class="admonition note">
 <p class="admonition-title">Where it sits — the polished fluid-root</p>
 <p>The refined version of <a href="../obys/">Obys</a>'s fluid-rem: same "one root scales everything," but with two references and a cap. Arguably the <strong>ideal</strong> fluid-root implementation — fluid where it helps, bounded where it doesn't — and the closest the field gets to <code>clamp</code>'s behaviour without touching <code>clamp</code>.</p>

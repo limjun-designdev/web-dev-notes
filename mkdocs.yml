@@ -72,6 +72,7 @@ nav:
       - modern-css/subgrid.md
       - modern-css/has-selector.md
       - modern-css/scroll-animation.md
+      - modern-css/clip-and-translate-parallax.md
       - modern-css/custom-cursors.md
   - Case Studies:
       - case-studies/ref.md
@@ -81,6 +82,10 @@ nav:
       - case-studies/obys.md
       - case-studies/locomotive.md
       - case-studies/cuberto.md
+  - E-com Case Studies:
+      - ecom-case-studies/on.md
+      - ecom-case-studies/lululemon.md
+      - ecom-case-studies/zara.md
   - Reference:
       - reference/field-notes.md
       - reference/cheat-sheet.md
